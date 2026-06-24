@@ -1,4 +1,4 @@
-org: torochiflado
+org: aldebaran2105
 service: api-web-scraping2
 
 provider:
@@ -8,7 +8,7 @@ provider:
   memorySize: 1024
   timeout: 30
   iam:
-    role: arn:aws:iam::792964198096:role/LabRole
+    role: arn:aws:iam::127291803328:role/LabRole
 
 functions:
   scrape_table:
